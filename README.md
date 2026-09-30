@@ -1,1 +1,87 @@
-PGRpdiBhbGlnbj0iY2VudGVyIj4KCiMg4pqhIFY0WiBSQVNIRCDimqEKClshW1R5cGluZyBTVkddKGh0dHBzOi8vcmVhZG1lLXR5cGluZy1zdmcuaGVyb2t1YXBwLmNvbT9mb250PUpldEJyYWlucytNb25vJnNpemU9MjImZHVyYXRpb249MjgwMCZwYXVzZT05MDAmY29sb3I9MDBGRjQxJmNlbnRlcj10cnVlJnZDZW50ZXI9dHJ1ZSZ3aWR0aD02NTAmbGluZXM9VGVybXV4K0hhY2tlcislN0MrQW5kcm9pZCtUb29scytEZXZlbG9wZXI7VGVsZWdyYW0rQm90K0J1aWxkZXIrJTdDK0NoYXRib3QrRW5naW5lZXI7Um9vdCtBY2Nlc3MrJUUyJTgwJUEyK0F1dG9tYXRpb24rJUUyJTgwJUEyK1JldmVyc2UrRW5naW5lZXJpbmc7V2VsY29tZSt0bytteStkaWdpdGFsK2xhYislRjAlOUYlOTElQkQpXShodHRwczovL2dpdC5pby90eXBpbmctc3ZnKQoKPGltZyBzcmM9Imh0dHBzOi8va29tYXJldi5jb20vZ2hwdmMvP3VzZXJuYW1lPXY0enJhc2hkJmNvbG9yPTAwZmY0MSZzdHlsZT1mbGF0LXNxdWFyZSZsYWJlbD1QUk9GSUxFK1ZJRVdTIiBhbHQ9InByb2ZpbGUgdmlld3MiIC8+CgojIyMg8J+RviBTZWxmLXRhdWdodCBkZXZlbG9wZXIgZnJvbSBCYW5nbGFkZXNoLCBidWlsZGluZyBpbiB0aGUgdGVybWluYWwuCgpJIGxpdmUgaW4gKipUZXJtdXgqKiDigJQgY3JhZnRpbmcgQW5kcm9pZCB0b29scywgVGVsZWdyYW0gYm90cyBhbmQgY2hhdGJvdHMsIGFuZAp0dXJuaW5nIHJvb3RlZCBwaG9uZXMgaW50byBmdWxsIGhhY2tpbmcgbGFicy4gTm8gZmFuY3kgSURFLCBqdXN0IGEgcGhvbmUsCmEgc2hlbGwsIGFuZCBvYnNlc3Npb24uCgo8L2Rpdj4KCi0tLQoKIyMjIPCfm6DvuI8gQXJzZW5hbAoKPGRpdiBhbGlnbj0iY2VudGVyIj4KCiFbUHl0aG9uXShodHRwczovL2ltZy5zaGllbGRzLmlvL2JhZGdlL1B5dGhvbi0wMEZGNDE/c3R5bGU9Zm9yLXRoZS1iYWRnZSZsb2dvPXB5dGhvbiZsb2dvQ29sb3I9YmxhY2spCiFbSmF2YVNjcmlwdF0oaHR0cHM6Ly9pbWcuc2hpZWxkcy5pby9iYWRnZS9KYXZhU2NyaXB0LTAwRkY0MT9zdHlsZT1mb3ItdGhlLWJhZGdlJmxvZ289amF2YXNjcmlwdCZsb2dvQ29sb3I9YmxhY2spCiFbSmF2YV0oaHR0cHM6Ly9pbWcuc2hpZWxkcy5pby9iYWRnZS9KYXZhLTAwRkY0MT9zdHlsZT1mb3ItdGhlLWJhZGdlJmxvZ289b3BlbmpkayZsb2dvQ29sb3I9YmxhY2spCiFbSFRNTDVdKGh0dHBzOi8vaW1nLnNoaWVsZHMuaW8vYmFkZ2UvSFRNTDUtMDBGRjQxP3N0eWxlPWZvci10aGUtYmFkZ2UmbG9nbz1odG1sNSZsb2dvQ29sb3I9YmxhY2spCiFbU2hlbGxdKGh0dHBzOi8vaW1nLnNoaWVsZHMuaW8vYmFkZ2UvU2hlbGxfU2NyaXB0LTAwRkY0MT9zdHlsZT1mb3ItdGhlLWJhZGdlJmxvZ289Z251LWJhc2gmbG9nb0NvbG9yPWJsYWNrKQohW1Rlcm11eF0oaHR0cHM6Ly9pbWcuc2hpZWxkcy5pby9iYWRnZS9UZXJtdXgtMDBGRjQxP3N0eWxlPWZvci10aGUtYmFkZ2UmbG9nbz1hbmRyb2lkJmxvZ29Db2xvcj1ibGFjaykKIVtUZWxlZ3JhbV0oaHR0cHM6Ly9pbWcuc2hpZWxkcy5pby9iYWRnZS9UZWxlZ3JhbV9Cb3RzLTAwRkY0MT9zdHlsZT1mb3ItdGhlLWJhZGdlJmxvZ289dGVsZWdyYW0mbG9nb0NvbG9yPWJsYWNrKQohW0FuZHJvaWRdKGh0dHBzOi8vaW1nLnNoaWVsZHMuaW8vYmFkZ2UvQW5kcm9pZC0wMEZGNDE/c3R5bGU9Zm9yLXRoZS1iYWRnZSZsb2dvPWFuZHJvaWQmbG9nb0NvbG9yPWJsYWNrKQohW0dpdF0oaHR0cHM6Ly9pbWcuc2hpZWxkcy5pby9iYWRnZS9HaXQtMDBGRjQxP3N0eWxlPWZvci10aGUtYmFkZ2UmbG9nbz1naXQmbG9nb0NvbG9yPWJsYWNrKQohW0xpbnV4XShodHRwczovL2ltZy5zaGllbGRzLmlvL2JhZGdlL0xpbnV4LTAwRkY0MT9zdHlsZT1mb3ItdGhlLWJhZGdlJmxvZ289bGludXgmbG9nb0NvbG9yPWJsYWNrKQoKPC9kaXY+CgotLS0KCiMjIyDwn5OKIFN0YXRzCgo8ZGl2IGFsaWduPSJjZW50ZXIiPgoKPGltZyBoZWlnaHQ9IjE3MCIgc3JjPSJodHRwczovL2dpdGh1Yi1yZWFkbWUtc3RhdHMudmVyY2VsLmFwcC9hcGk/dXNlcm5hbWU9djR6cmFzaGQmc2hvd19pY29ucz10cnVlJnRoZW1lPWRhcmsmdGl0bGVfY29sb3I9MDBGRjQxJmljb25fY29sb3I9MDBGRjQxJnRleHRfY29sb3I9QzlEMUQ5JmJnX2NvbG9yPTBEMTExNyZib3JkZXJfY29sb3I9MDBGRjQxJmhpZGVfYm9yZGVyPWZhbHNlIiBhbHQ9IkdpdEh1YiBzdGF0cyIgLz4KPGltZyBoZWlnaHQ9IjE3MCIgc3JjPSJodHRwczovL2dpdGh1Yi1yZWFkbWUtc3RhdHMudmVyY2VsLmFwcC9hcGkvdG9wLWxhbmdzLz91c2VybmFtZT12NHpyYXNoZCZsYXlvdXQ9Y29tcGFjdCZ0aGVtZT1kYXJrJnRpdGxlX2NvbG9yPTAwRkY0MSZ0ZXh0X2NvbG9yPUM5RDFEOSZiZ19jb2xvcj0wRDExMTcmYm9yZGVyX2NvbG9yPTAwRkY0MSZoaWRlX2JvcmRlcj1mYWxzZSIgYWx0PSJUb3AgbGFuZ3VhZ2VzIiAvPgoKPGltZyBzcmM9Imh0dHBzOi8vZ2l0aHViLXJlYWRtZS1zdHJlYWstc3RhdHMuaGVyb2t1YXBwLmNvbS8/dXNlcj12NHpyYXNoZCZ0aGVtZT1kYXJrJnJpbmc9MDBGRjQxJmZpcmU9MDBGRjQxJmN1cnJTdHJlYWtMYWJlbD0wMEZGNDEmYmFja2dyb3VuZD0wRDExMTcmYm9yZGVyPTAwRkY0MSIgYWx0PSJHaXRIdWIgc3RyZWFrIiAvPgoKPC9kaXY+CgotLS0KCiMjIyDwn5SlIEZlYXR1cmVkIFByb2plY3RzCgo8ZGl2IGFsaWduPSJjZW50ZXIiPgoKWyFbcmFzaGQtYm90LWhvc3RpbmddKGh0dHBzOi8vZ2l0aHViLXJlYWRtZS1zdGF0cy52ZXJjZWwuYXBwL2FwaS9waW4vP3VzZXJuYW1lPXY0enJhc2hkJnJlcG89cmFzaGQtYm90LWhvc3RpbmcmdGhlbWU9ZGFyayZ0aXRsZV9jb2xvcj0wMEZGNDEmaWNvbl9jb2xvcj0wMEZGNDEmdGV4dF9jb2xvcj1DOUQxRDkmYmdfY29sb3I9MEQxMTE3JmJvcmRlcl9jb2xvcj0wMEZGNDEpXShodHRwczovL2dpdGh1Yi5jb20vdjR6cmFzaGQvcmFzaGQtYm90LWhvc3RpbmcpClshW1Y0WlJBU0hELUNIQVQtQk9UXShodHRwczovL2dpdGh1Yi1yZWFkbWUtc3RhdHMudmVyY2VsLmFwcC9hcGkvcGluLz91c2VybmFtZT12NHpyYXNoZCZyZXBvPVY0WlJBU0hELUNIQVQtQk9UJnRoZW1lPWRhcmsmdGl0bGVfY29sb3I9MDBGRjQxJmljb25fY29sb3I9MDBGRjQxJnRleHRfY29sb3I9QzlEMUQ5JmJnX2NvbG9yPTBEMTExNyZib3JkZXJfY29sb3I9MDBGRjQxKV0oaHR0cHM6Ly9naXRodWIuY29tL3Y0enJhc2hkL1Y0WlJBU0hELUNIQVQtQk9UKQoKWyFbcmFzaGQtYXBwLS1zdG9yZV0oaHR0cHM6Ly9naXRodWItcmVhZG1lLXN0YXRzLnZlcmNlbC5hcHAvYXBpL3Bpbi8/dXNlcm5hbWU9djR6cmFzaGQmcmVwbz1yYXNoZC1hcHAtLXN0b3JlJnRoZW1lPWRhcmsmdGl0bGVfY29sb3I9MDBGRjQxJmljb25fY29sb3I9MDBGRjQxJnRleHRfY29sb3I9QzlEMUQ5JmJnX2NvbG9yPTBEMTExNyZib3JkZXJfY29sb3I9MDBGRjQxKV0oaHR0cHM6Ly9naXRodWIuY29tL3Y0enJhc2hkL3Jhc2hkLWFwcC0tc3RvcmUpClshW1JBU0hELVRlcm11eFN0eWxlUHJvXShodHRwczovL2dpdGh1Yi1yZWFkbWUtc3RhdHMudmVyY2VsLmFwcC9hcGkvcGluLz91c2VybmFtZT12NHpyYXNoZCZyZXBvPVJBU0hELVRlcm11eFN0eWxlUHJvJnRoZW1lPWRhcmsmdGl0bGVfY29sb3I9MDBGRjQxJmljb25fY29sb3I9MDBGRjQxJnRleHRfY29sb3I9QzlEMUQ5JmJnX2NvbG9yPTBEMTExNyZib3JkZXJfY29sb3I9MDBGRjQxKV0oaHR0cHM6Ly9naXRodWIuY29tL3Y0enJhc2hkL1JBU0hELVRlcm11eFN0eWxlUHJvKQoKPC9kaXY+CgotLS0KCiMjIyDwn4yQIENvbm5lY3QgV2l0aCBNZQoKPGRpdiBhbGlnbj0iY2VudGVyIj4KClshW1Rpa1Rva10oaHR0cHM6Ly9pbWcuc2hpZWxkcy5pby9iYWRnZS9UaWtUb2stQHY0enJhc2hkLTAwRkY0MT9zdHlsZT1mb3ItdGhlLWJhZGdlJmxvZ289dGlrdG9rJmxvZ29Db2xvcj1ibGFjayldKGh0dHBzOi8vd3d3LnRpa3Rvay5jb20vQHY0enJhc2hkKQpbIVtZb3VUdWJlXShodHRwczovL2ltZy5zaGllbGRzLmlvL2JhZGdlL1lvdVR1YmUtQFY0WnRlZW0tMDBGRjQxP3N0eWxlPWZvci10aGUtYmFkZ2UmbG9nbz15b3V0dWJlJmxvZ29Db2xvcj1ibGFjayldKGh0dHBzOi8vd3d3LnlvdXR1YmUuY29tL0BWNFp0ZWVtKQpbIVtUZWxlZ3JhbV0oaHR0cHM6Ly9pbWcuc2hpZWxkcy5pby9iYWRnZS9UZWxlZ3JhbS1AdjR6cmFzZWhkLTAwRkY0MT9zdHlsZT1mb3ItdGhlLWJhZGdlJmxvZ289dGVsZWdyYW0mbG9nb0NvbG9yPWJsYWNrKV0oaHR0cHM6Ly90Lm1lL3Y0enJhc2VoZCkKWyFbRmFjZWJvb2tdKGh0dHBzOi8vaW1nLnNoaWVsZHMuaW8vYmFkZ2UvRmFjZWJvb2stdjR6cmFzaGQ1LTAwRkY0MT9zdHlsZT1mb3ItdGhlLWJhZGdlJmxvZ289ZmFjZWJvb2smbG9nb0NvbG9yPWJsYWNrKV0oaHR0cHM6Ly93d3cuZmFjZWJvb2suY29tL3Y0enJhc2hkNSkKCjwvZGl2PgoKLS0tCgo8ZGl2IGFsaWduPSJjZW50ZXIiPgoKYGBgYmFzaAokIHdob2FtaQo+IHY0enJhc2hkIOKAlCBidWlsZGluZyBmcm9tIGEgcGhvbmUsIHNoaXBwaW5nIGxpa2UgYSBsYWIuIOKaoQpgYGAKCuKtkCAqSWYgbXkgdG9vbHMgaGVscGVkIHlvdSwgZHJvcCBhIHN0YXIg4oCUIGl0IGZ1ZWxzIHRoZSBuZXh0IGJ1aWxkLioKCjwvZGl2Pgo=
+<div align="center">
+
+# ⚡ V4Z RASHD ⚡
+
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=22&duration=2800&pause=900&color=00FF41&center=true&vCenter=true&width=650&lines=Termux+Hacker+%7C+Android+Tools+Developer;Telegram+Bot+Builder+%7C+Chatbot+Engineer;Root+Access+%E2%80%A2+Automation+%E2%80%A2+Reverse+Engineering;Welcome+to+my+digital+lab+%F0%9F%91%BD)](https://git.io/typing-svg)
+
+<img src="https://komarev.com/ghpvc/?username=v4zrashd&color=00ff41&style=flat-square&label=PROFILE+VIEWS" alt="profile views" />
+
+### 👾 Self-taught developer from Bangladesh, building in the terminal.
+
+I live in **Termux** — crafting Android tools, Telegram bots and chatbots, and
+turning rooted phones into full hacking labs. No fancy IDE, just a phone,
+a shell, and obsession.
+
+</div>
+
+---
+
+### 🛠️ Arsenal
+
+<div align="center">
+
+![Python](https://img.shields.io/badge/Python-00FF41?style=for-the-badge&logo=python&logoColor=black)
+![JavaScript](https://img.shields.io/badge/JavaScript-00FF41?style=for-the-badge&logo=javascript&logoColor=black)
+![Java](https://img.shields.io/badge/Java-00FF41?style=for-the-badge&logo=openjdk&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-00FF41?style=for-the-badge&logo=html5&logoColor=black)
+![Shell](https://img.shields.io/badge/Shell_Script-00FF41?style=for-the-badge&logo=gnu-bash&logoColor=black)
+![Termux](https://img.shields.io/badge/Termux-00FF41?style=for-the-badge&logo=android&logoColor=black)
+![Telegram](https://img.shields.io/badge/Telegram_Bots-00FF41?style=for-the-badge&logo=telegram&logoColor=black)
+![Android](https://img.shields.io/badge/Android-00FF41?style=for-the-badge&logo=android&logoColor=black)
+![Git](https://img.shields.io/badge/Git-00FF41?style=for-the-badge&logo=git&logoColor=black)
+![Linux](https://img.shields.io/badge/Linux-00FF41?style=for-the-badge&logo=linux&logoColor=black)
+
+</div>
+
+---
+
+### 📊 Stats
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=v4zrashd&show_icons=true&theme=dark&title_color=00FF41&icon_color=00FF41&text_color=C9D1D9&bg_color=0D1117&border_color=00FF41&hide_border=false" alt="GitHub stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=v4zrashd&layout=compact&theme=dark&title_color=00FF41&text_color=C9D1D9&bg_color=0D1117&border_color=00FF41&hide_border=false" alt="Top languages" />
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=v4zrashd&theme=dark&ring=00FF41&fire=00FF41&currStreakLabel=00FF41&background=0D1117&border=00FF41" alt="GitHub streak" />
+
+</div>
+
+---
+
+### 🔥 Featured Projects
+
+<div align="center">
+
+[![rashd-bot-hosting](https://github-readme-stats.vercel.app/api/pin/?username=v4zrashd&repo=rashd-bot-hosting&theme=dark&title_color=00FF41&icon_color=00FF41&text_color=C9D1D9&bg_color=0D1117&border_color=00FF41)](https://github.com/v4zrashd/rashd-bot-hosting)
+[![V4ZRASHD-CHAT-BOT](https://github-readme-stats.vercel.app/api/pin/?username=v4zrashd&repo=V4ZRASHD-CHAT-BOT&theme=dark&title_color=00FF41&icon_color=00FF41&text_color=C9D1D9&bg_color=0D1117&border_color=00FF41)](https://github.com/v4zrashd/V4ZRASHD-CHAT-BOT)
+
+[![rashd-app--store](https://github-readme-stats.vercel.app/api/pin/?username=v4zrashd&repo=rashd-app--store&theme=dark&title_color=00FF41&icon_color=00FF41&text_color=C9D1D9&bg_color=0D1117&border_color=00FF41)](https://github.com/v4zrashd/rashd-app--store)
+[![RASHD-TermuxStylePro](https://github-readme-stats.vercel.app/api/pin/?username=v4zrashd&repo=RASHD-TermuxStylePro&theme=dark&title_color=00FF41&icon_color=00FF41&text_color=C9D1D9&bg_color=0D1117&border_color=00FF41)](https://github.com/v4zrashd/RASHD-TermuxStylePro)
+
+</div>
+
+---
+
+### 🌐 Connect With Me
+
+<div align="center">
+
+[![TikTok](https://img.shields.io/badge/TikTok-@v4zrashd-00FF41?style=for-the-badge&logo=tiktok&logoColor=black)](https://www.tiktok.com/@v4zrashd)
+[![YouTube](https://img.shields.io/badge/YouTube-@V4Zteem-00FF41?style=for-the-badge&logo=youtube&logoColor=black)](https://www.youtube.com/@V4Zteem)
+[![Telegram](https://img.shields.io/badge/Telegram-@v4zrasehd-00FF41?style=for-the-badge&logo=telegram&logoColor=black)](https://t.me/v4zrasehd)
+[![Facebook](https://img.shields.io/badge/Facebook-v4zrashd5-00FF41?style=for-the-badge&logo=facebook&logoColor=black)](https://www.facebook.com/v4zrashd5)
+
+</div>
+
+---
+
+<div align="center">
+
+```bash
+$ whoami
+> v4zrashd — building from a phone, shipping like a lab. ⚡
+```
+
+⭐ *If my tools helped you, drop a star — it fuels the next build.*
+
+</div>
