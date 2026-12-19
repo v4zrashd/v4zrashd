@@ -1,5 +1,8 @@
 <div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:E10600,100:1a0000&height=180&section=header&text=V4Z%20RASHD&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Dream%20Big.%20Code%20Bigger.&descAlignY=58&descSize=20" width="100%" alt="header" />
+
+
 <img src="https://avatars.githubusercontent.com/u/296184379?v=4" width="220" alt="RASHD logo" />
 
 # V4Z RASHD
@@ -65,6 +68,18 @@ Self-taught developer from Bangladesh. I build mobile-first tools for Termux and
 
 ---
 
+---
+
+### Trophies & Activity
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=v4zrashd&theme=darkhub&no-frame=true&no-bg=true&margin-w=6&column=7" alt="trophies" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=v4zrashd&bg_color=0D1117&color=E10600&line=E10600&point=ffffff&area=true&hide_border=true" width="100%" alt="activity graph" />
+
+</div>
+
 ### Connect
 
 <div align="center">
@@ -89,3 +104,5 @@ $ whoami
 *If my tools helped you, drop a star — it fuels the next build.*
 
 </div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a0000,100:E10600&height=120&section=footer&animation=fadeIn" width="100%" alt="footer" />
